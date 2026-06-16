@@ -1,0 +1,21 @@
+{
+  "name": "fm-design-skills",
+  "owner": {
+    "name": "Lefteris",
+    "email": "letheos@gmail.com"
+  },
+  "metadata": {
+    "description": "Design-language skills and tools for building rigorous, verifiable web layouts.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "muller-brockmann-grids",
+      "source": "./",
+      "description": "Build editorial/magazine/report webpages on a genuine Müller-Brockmann modular grid — real, visible, and verified. Includes a scaffold generator and a Puppeteer harness proving 0px adherence.",
+      "version": "1.0.0",
+      "category": "design",
+      "keywords": ["design", "grid", "swiss", "editorial", "typography", "muller-brockmann"]
+    }
+  ]
+}

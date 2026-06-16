@@ -1,0 +1,21 @@
+{
+  "name": "muller-brockmann-grids",
+  "version": "1.0.0",
+  "description": "Build editorial/magazine/report webpages on a genuine Müller-Brockmann modular grid (Swiss / International Typographic Style) — real, visible, and verified. Ships a scaffold generator and a Puppeteer harness that proves 0px grid adherence.",
+  "author": {
+    "name": "Lefteris",
+    "email": "letheos@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "typography",
+    "grid",
+    "swiss-modernism",
+    "international-typographic-style",
+    "editorial",
+    "layout",
+    "muller-brockmann",
+    "baseline"
+  ]
+}
