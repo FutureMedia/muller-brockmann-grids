@@ -16,6 +16,17 @@
       "version": "1.0.0",
       "category": "design",
       "keywords": ["design", "grid", "swiss", "editorial", "typography", "muller-brockmann"]
+    },
+    {
+      "name": "vignelli-canon",
+      "source": {
+        "source": "github",
+        "repo": "FutureMedia/vignelli-canon"
+      },
+      "description": "Massimo Vignelli's complete design discipline from The Vignelli Canon — Intangibles + Tangibles, the grid, Helvetica-led two-size typography, primary-color-as-identifier, and NYC Subway / Grandi Stazioni wayfinding module logic. Ships a deterministic token generator.",
+      "version": "1.0.0",
+      "category": "design",
+      "keywords": ["design", "typography", "branding", "wayfinding", "vignelli", "swiss-modernism", "identity"]
     }
   ]
 }
